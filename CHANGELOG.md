@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.8.x
+
+- prepare Zed extension for the Zed extension registry (theme ID, `themes/` layout, license)
+
 ## 2.7.x
 
 - update IDEA theme to fix text that is too low contrast

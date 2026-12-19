@@ -81,8 +81,10 @@ export default class Compiler {
       theme.themes.push(base);
     });
 
+    const themesDir = `${paths.ZED_OUTPUT_PATH}/themes`;
+    fs.mkdirSync(themesDir, { recursive: true });
     const outputFileName = "solarized-chandrian";
-    this.writeOutputFile(theme, paths.ZED_OUTPUT_PATH, outputFileName, "json");
+    this.writeOutputFile(theme, themesDir, outputFileName, "json");
   };
 
   getPackage = () => {

@@ -2,17 +2,17 @@
 	"name": "solarized-chandrian",
 	"displayName": "Solarized Chandrian",
 	"description": "A semantic solarized color theme",
-	"version": "2.7.3",
+	"version": "2.8.0",
 	"publisher": "jackkenney",
 	"author": "Jack Kenney",
-	"license": "ISC",
+	"license": "MIT",
 	"scripts": {
 		"compile": "node ./src/build/compile-themes.mjs",
 		"code-package": "vsce package",
 		"code-publish": "vsce package && vsce publish",
 		"code-test-install": "npm run compile && vsce package && code --install-extension solarized-chandrian-$(node -pe 'require(`./package.json`).version').vsix",
-		"zed-test-install": "npm run compile && cp dist/zed/solarized-chandrian.json ~/.config/zed/themes/solarized-chandrian.json",
-		"zed-validate": "npm run compile && ajv validate -s src/templates-zed/reference/schema.json -d dist/zed/solarized-chandrian.json"
+		"zed-test-install": "npm run compile && cp dist/zed/themes/solarized-chandrian.json ~/.config/zed/themes/solarized-chandrian.json",
+		"zed-validate": "npm run compile && ajv validate -s src/templates-zed/reference/schema.json -d dist/zed/themes/solarized-chandrian.json"
 	},
 	"icon": "icon.png",
 	"galleryBanner": {

@@ -1,7 +1,7 @@
-id = "solarized-chandrian"
+id = "solarized-chandrian-theme"
 name = "Solarized Chandrian Theme"
 version = "{version}"
 schema_version = 1
 authors = ["Jack Kenney <jack@kenney.dev>"]
-description = "Solarized Chandrian Theme for Zed"
+description = "A higher-contrast version of solarized for ease of reading. Available in black, dark blue, and tan."
 repository = "https://github.com/jackkenney/solarized-chandrian-theme"
